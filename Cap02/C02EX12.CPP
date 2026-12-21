@@ -21,7 +21,7 @@ int main(void)
 
   V = H * PI * pow(R, 2);
 
-  cout << "Area do Cilindro .: " << V << endl;
+  cout << "Volume do Cilindro .: " << V << endl;
 
   cout << endl;
   cout << "Tecle <Enter> para encerrar... ";
